@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  network_security_config.xml
+  OSMDroid tile servers (tile.openstreetmap.org) are HTTPS only,
+  so we can keep cleartext fully disabled.
+  Reference in AndroidManifest: android:networkSecurityConfig="@xml/network_security_config"
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

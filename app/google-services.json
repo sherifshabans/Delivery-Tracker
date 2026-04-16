@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "845833839681",
+    "project_id": "where-are-you-42b53",
+    "storage_bucket": "where-are-you-42b53.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:845833839681:android:357d55d9124784310992c0",
+        "android_client_info": {
+          "package_name": "com.elsharif.deliverytracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFv_Wmz12G6S5jee7yG3ucsD-n7_SsxkM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

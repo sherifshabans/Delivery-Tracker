@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">DeliveryTracker</string>
+    <string name="tracking_notification_channel">Delivery Tracking</string>
+    <string name="tracking_active">Tracking active</string>
+    <string name="stop_tracking">Stop</string>
+    <string name="mapbox_access_token">pk.eyJ1Ijoic2hlcmlmLXNoYWJhbjEyMyIsImEiOiJjbW50aHMybmMwbHJ5MnJxcGx5Y213aTc1In0.7ZMDJJ8o6w4BQ5SXsKZItg</string>
+    <string name="default_web_client_id">845833839681-oupp8dvib8etj8hpkjpb1ukfi8arsp5d.apps.googleusercontent.com</string>
+</resources>
